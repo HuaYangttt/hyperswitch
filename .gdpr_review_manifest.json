@@ -1,0 +1,41 @@
+{
+  "base_commit": "18b1246288f6ad5a3056f808c48b17f04075ee5b",
+  "base_commit_sha": "6bf99048673c9a8f02dfe6f061226da03fc1aadb",
+  "branch": "code-review/6bf99048-279fc219951d",
+  "buggy_files": [
+    "crates/api_models/src/customers.rs",
+    "crates/router/src/compatibility/stripe/customers.rs",
+    "crates/router/src/compatibility/stripe/customers/types.rs",
+    "crates/router/src/compatibility/stripe/errors.rs",
+    "crates/router/src/core/customers.rs",
+    "crates/router/src/core/errors/api_error_response.rs",
+    "crates/router/src/core/payment_methods/cards.rs",
+    "crates/router/src/db/address.rs",
+    "crates/router/src/db/locker_mock_up.rs",
+    "crates/router/src/routes/customers.rs",
+    "crates/storage_models/src/query/address.rs",
+    "crates/storage_models/src/query/locker_mock_up.rs"
+  ],
+  "case_id": "279fc219951d",
+  "code_base_b": "juspay/hyperswitch",
+  "schema_version": 2,
+  "target_files": [
+    "crates/api_models/src/customers.rs",
+    "crates/router/src/compatibility/stripe/customers.rs",
+    "crates/router/src/compatibility/stripe/customers/types.rs",
+    "crates/router/src/compatibility/stripe/errors.rs",
+    "crates/router/src/core/customers.rs",
+    "crates/router/src/core/errors/api_error_response.rs",
+    "crates/router/src/core/payment_methods/cards.rs",
+    "crates/router/src/db/address.rs",
+    "crates/router/src/db/locker_mock_up.rs",
+    "crates/router/src/routes/customers.rs",
+    "crates/storage_models/src/query/address.rs",
+    "crates/storage_models/src/query/locker_mock_up.rs",
+    "crates/router/src/compatibility/stripe/app.rs",
+    "crates/router/src/connector/checkout/transformers.rs",
+    "crates/router/src/types/api/enums.rs",
+    "crates/router/src/types/api/payment_methods.rs",
+    "crates/storage_models/src/query/temp_card.rs"
+  ]
+}
